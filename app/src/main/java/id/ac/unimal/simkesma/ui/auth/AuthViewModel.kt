@@ -44,7 +44,7 @@ class AuthViewModel : ViewModel() {
         }
     }
 
-    fun register(nama: String, nim: String, email: String, pass: String) {
+    fun register(nama: String, nim: String, email: String, jurusan: String, pass: String) {
         _state.value = AuthState.Loading
         auth.createUserWithEmailAndPassword(email, pass).addOnCompleteListener { t ->
             if (!t.isSuccessful) {
@@ -54,7 +54,7 @@ class AuthViewModel : ViewModel() {
             val role = if (email.equals(ADMIN_EMAIL, true)) "admin" else "user"
             Repo.setValue(
                 "users/$uid",
-                mapOf("nama" to nama, "nim" to nim, "email" to email, "role" to role)
+                mapOf("nama" to nama, "nim" to nim, "email" to email, "jurusan" to jurusan, "role" to role)
             ) { err ->
                 if (err != null) {
                     _state.value = AuthState.Error(R.string.err_generic)

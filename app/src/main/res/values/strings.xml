@@ -378,6 +378,7 @@
         <item>Terbaru</item>
         <item>Terlama</item>
         <item>Nama (A–Z)</item>
+        <item>NIM</item>
     </string-array>
     <string-array name="hijri_months">
         <item>Muharram</item>
@@ -426,4 +427,30 @@
     </string-array>
     <string name="btn_view_struktur">Lihat Struktur Organisasi</string>
     <string name="pengurus_empty">Belum ada pengurus yang ditetapkan.</string>
+    <string name="f_jurusan">Jurusan / Program Studi</string>
+    <string name="all_jurusan">Semua Jurusan</string>
+    <string-array name="opt_jurusan">
+        <item>Teknik Informatika</item>
+        <item>Teknik Sipil</item>
+        <item>Teknik Industri</item>
+        <item>Teknik Kimia</item>
+        <item>Teknik Mesin</item>
+        <item>Teknik Elektro</item>
+        <item>Agroteknologi</item>
+        <item>Agribisnis</item>
+        <item>Akuntansi</item>
+        <item>Ekonomi Pembangunan</item>
+        <item>Manajemen</item>
+        <item>Ilmu Hukum</item>
+        <item>Ilmu Politik</item>
+        <item>Sosiologi</item>
+        <item>Ilmu Administrasi Negara</item>
+        <item>Kedokteran</item>
+        <item>Psikologi</item>
+        <item>Kesehatan Masyarakat</item>
+        <item>Keperawatan</item>
+        <item>Lainnya</item>
+    </string-array>
+    <string name="language">Bahasa</string>
+    <string name="btn_open_map">Buka &amp; Lacak Lokasi di Google Maps</string>
 </resources>

@@ -38,6 +38,7 @@ class ListViewModel(val ent: Entity) : ViewModel() {
         out = when (sort) {
             1 -> out.sortedBy(key)
             2 -> out.sortedBy { it.str(ent.titleKey).lowercase() }
+            3 -> out.sortedBy { it.str("nim") }
             else -> out.sortedByDescending(key)
         }
         return out

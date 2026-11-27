@@ -21,6 +21,10 @@ class LoginActivity : AppCompatActivity() {
     private val vm: AuthViewModel by viewModels()
     private var adminMode = false
 
+    override fun attachBaseContext(newBase: android.content.Context) {
+        super.attachBaseContext(id.ac.unimal.simkesma.util.LocaleHelper.wrap(newBase))
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         // Sesi tersimpan: langsung masuk tanpa login ulang.

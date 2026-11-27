@@ -259,6 +259,15 @@
                     android:text="@string/btn_show_qr"
                     android:visibility="gone"
                     app:icon="@drawable/ic_qr_code" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnMap"
+                    style="@style/Widget.Simkesma.TonalButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/btn_open_map"
+                    app:icon="@drawable/ic_location_on" />
             </LinearLayout>
 
             <LinearLayout

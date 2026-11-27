@@ -116,6 +116,18 @@ class DetailFragment : BaseFragment(R.layout.fragment_detail) {
     // ---------- rapat: notula, konfirmasi, QR ----------
     private fun setupRapat() {
         b.llRapat.visibility = View.VISIBLE
+        b.btnMap.setOnClickListener {
+            val loc = current?.str("lokasi").orEmpty()
+            val gmmIntentUri = android.net.Uri.parse("geo:0,0?q=" + android.net.Uri.encode(loc))
+            val mapIntent = android.content.Intent(android.content.Intent.ACTION_VIEW, gmmIntentUri)
+            mapIntent.setPackage("com.google.android.apps.maps")
+            try {
+                startActivity(mapIntent)
+            } catch (e: Exception) {
+                val webIntent = android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse("https://www.google.com/maps/search/?api=1&query=" + android.net.Uri.encode(loc)))
+                startActivity(webIntent)
+            }
+        }
         stops.add(Repo.watch("notula/$itemId/isi") { s ->
             if (_b == null) return@watch
             b.tvNotula.text = s.getValue(String::class.java)?.takeIf { it.isNotBlank() } ?: getString(R.string.notula_empty)

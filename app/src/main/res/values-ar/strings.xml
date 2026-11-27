@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">سيمكيسما UKM-PTQ</string>
+    <string name="btn_login">تسجيل الدخول الآن</string>
+    <string name="register_prompt">ليس لديك حساب؟ تسجيل</string>
+    <string name="login_prompt">هل لديك حساب بالفعل؟ تسجيل الدخول</string>
+    <string name="register_title">تسجيل الأعضاء</string>
+    <string name="btn_register">سجل الان</string>
+    <string name="label_email">البريد الإلكتروني</string>
+    <string name="label_password">كلمة المرور</string>
+    <string name="label_confirm">تأكيد كلمة المرور</string>
+    <string name="forgot_password">هل نسيت كلمة المرور؟</string>
+    <string name="ent_anggota">بيانات الأعضاء</string>
+    <string name="ent_pengurus">مسؤولو المنظمة</string>
+    <string name="ent_struktur">الهيكل التنظيمي</string>
+    <string name="ent_surat_masuk">البريد الوارد</string>
+    <string name="ent_surat_keluar">البريد الصادر</string>
+    <string name="ent_rapat">جدول الاجتماعات</string>
+    <string name="ent_proker">برنامج العمل</string>
+    <string name="ent_divisi">الأقسام</string>
+    <string name="ent_presensi">الحضور</string>
+    <string name="ent_arsip">أرشيف المستندات</string>
+    <string name="ent_pengumuman">الإعلانات</string>
+    <string name="ent_periode">فترة الإدارة</string>
+    <string name="btn_open_map">فتح وتتبع الموقع في خرائط جوجل</string>
+    <string name="language">اللغة</string>
+</resources>

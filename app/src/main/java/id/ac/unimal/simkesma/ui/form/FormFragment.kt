@@ -133,6 +133,17 @@ class FormFragment : BaseFragment(R.layout.fragment_form) {
                 if (r is Resource.Success) updateOpts()
             }
         }
+        if (f.key == "jurusan") {
+            dd.inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_FLAG_CAP_WORDS
+            dd.setOnItemClickListener { _, _, position, _ ->
+                val opts = if (f.source != null) Repo.values(f.source, f.sourceKey) else resources.getStringArray(f.options).toList()
+                val selected = opts.getOrNull(position).orEmpty()
+                if (selected.equals("Lainnya", true)) {
+                    dd.setText("", false)
+                    dd.requestFocus()
+                }
+            }
+        }
         if (ent.node == "pengurus" && f.key == "namaLengkap") {
             dd.setOnItemClickListener { _, _, position, _ ->
                 val opts = if (f.source != null) Repo.values(f.source, f.sourceKey) else emptyList()
@@ -143,6 +154,7 @@ class FormFragment : BaseFragment(R.layout.fragment_form) {
                     tils["nim"]?.editText?.setText(m.str("nim"))
                     tils["email"]?.editText?.setText(m.str("email"))
                     tils["telepon"]?.editText?.setText(m.str("telepon"))
+                    tils["jurusan"]?.editText?.setText(m.str("jurusan"))
                 }
             }
         }

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">SIMKESMA UKM-PTQ</string>
+    <string name="btn_login">Sign In Now</string>
+    <string name="register_prompt">Don\'t have an account? Register</string>
+    <string name="login_prompt">Already have an account? Sign In</string>
+    <string name="register_title">Member Registration</string>
+    <string name="btn_register">Register Now</string>
+    <string name="label_email">Email Address</string>
+    <string name="label_password">Password</string>
+    <string name="label_confirm">Confirm Password</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="ent_anggota">Member Data</string>
+    <string name="ent_pengurus">Organization Officers</string>
+    <string name="ent_struktur">Organizational Structure</string>
+    <string name="ent_surat_masuk">Incoming Mail</string>
+    <string name="ent_surat_keluar">Outgoing Mail</string>
+    <string name="ent_rapat">Meeting Schedule</string>
+    <string name="ent_proker">Work Program</string>
+    <string name="ent_divisi">Divisions</string>
+    <string name="ent_presensi">Attendance</string>
+    <string name="ent_arsip">Document Archive</string>
+    <string name="ent_pengumuman">Announcements</string>
+    <string name="ent_periode">Management Period</string>
+    <string name="btn_open_map">Open &amp; Track Location in Google Maps</string>
+    <string name="language">Language</string>
+</resources>

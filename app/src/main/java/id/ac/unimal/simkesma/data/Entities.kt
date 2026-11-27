@@ -50,11 +50,13 @@ object Entities {
             F("nim", R.string.f_nim, T.DIGITS),
             F("email", R.string.f_email, T.EMAIL),
             F("telepon", R.string.f_telepon, T.PHONE),
+            F("jurusan", R.string.f_jurusan, T.DROPDOWN, options = R.array.opt_jurusan),
             F("status", R.string.f_status_anggota, T.DROPDOWN, options = R.array.opt_status_anggota),
             F("foto", R.string.f_foto, T.FILE, required = false)
         ),
         titleKey = "namaLengkap", dateKey = "createdAt",
         filters = listOf(
+            Filter("jurusan", R.string.all_jurusan, options = R.array.opt_jurusan),
             Filter("status", R.string.all_status, options = R.array.opt_status_anggota)
         ),
         boxStyle = false, unit = R.string.unit_anggota,
@@ -62,10 +64,10 @@ object Entities {
         toCard = { c, i, _ ->
             Card(
                 strip = StatusStyle.colors(c, i.str("status")).third,
-                category = "ANGGOTA", date = null, title = i.str("namaLengkap"),
+                category = i.str("jurusan").uppercase(), date = null, title = i.str("namaLengkap"),
                 status = i.str("status"),
                 line1 = str(c, R.string.fmt_nim, i.str("nim")), line1Icon = R.drawable.ic_badge,
-                line2 = i.str("telepon").ifBlank { i.str("email") }, line2Icon = R.drawable.ic_call,
+                line2 = i.str("jurusan").ifBlank { i.str("telepon") }, line2Icon = R.drawable.ic_apartment,
                 avatarBase64 = i.str("foto")
             )
         }
@@ -290,6 +292,7 @@ object Entities {
             F("nim", R.string.f_nim, T.DIGITS),
             F("email", R.string.f_email, T.EMAIL),
             F("telepon", R.string.f_telepon, T.PHONE),
+            F("jurusan", R.string.f_jurusan, T.DROPDOWN, options = R.array.opt_jurusan),
             F("divisi", R.string.f_divisi, T.DROPDOWN, required = false, source = "divisi", sourceKey = "nama"),
             F("jabatan", R.string.f_jabatan, T.DROPDOWN, options = R.array.opt_jabatan),
             F("periode", R.string.f_periode, T.DROPDOWN, source = "periode", sourceKey = "nama"),
@@ -297,6 +300,7 @@ object Entities {
         ),
         titleKey = "namaLengkap", dateKey = "createdAt",
         filters = listOf(
+            Filter("jurusan", R.string.all_jurusan, options = R.array.opt_jurusan),
             Filter("divisi", R.string.all_divisi, source = "divisi"),
             Filter("periode", R.string.select_periode, source = "periode", sourceKey = "nama")
         ),

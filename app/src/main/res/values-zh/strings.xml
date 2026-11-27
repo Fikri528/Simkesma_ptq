@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">SIMKESMA UKM-PTQ</string>
+    <string name="btn_login">立即登录</string>
+    <string name="register_prompt">没有账号？注册</string>
+    <string name="login_prompt">已有账号？登录</string>
+    <string name="register_title">会员注册</string>
+    <string name="btn_register">立即注册</string>
+    <string name="label_email">电子邮箱</string>
+    <string name="label_password">密码</string>
+    <string name="label_confirm">确认密码</string>
+    <string name="forgot_password">忘记密码？</string>
+    <string name="ent_anggota">会员数据</string>
+    <string name="ent_pengurus">组织官员</string>
+    <string name="ent_struktur">组织架构</string>
+    <string name="ent_surat_masuk">收件箱</string>
+    <string name="ent_surat_keluar">发件箱</string>
+    <string name="ent_rapat">会议日程</string>
+    <string name="ent_proker">工作计划</string>
+    <string name="ent_divisi">部门</string>
+    <string name="ent_presensi">考勤</string>
+    <string name="ent_arsip">文档档案</string>
+    <string name="ent_pengumuman">公告</string>
+    <string name="ent_periode">管理周期</string>
+    <string name="btn_open_map">在谷歌地图中打开并追踪位置</string>
+    <string name="language">语言</string>
+</resources>
